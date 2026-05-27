@@ -117,7 +117,6 @@ export const loginUser = () => {
     saveCurrentUser(currentUser);
     showUserDropdown(currentUser);
     closeModal();
-    alert("Bienvenido/a " + currentUser.name + ". ¡Sesión iniciada correctamente!");
 };
 
 export const recoverPassword = () => {

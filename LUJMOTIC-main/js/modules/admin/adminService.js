@@ -5,9 +5,9 @@ export const validateAdminAccess = () => {
     if (!currentUser) {
         return { isAdmin: false, error: "Debes iniciar sesión." };
     }
-    const allowedRoles = ["admin", "proveedor"];
+    const allowedRoles = ["admin"];
     if (!allowedRoles.includes(currentUser.role)) {
-        return { isAdmin: false, error: "Acceso denegado. Solo administradores o proveedores autorizados." };
+        return { isAdmin: false, error: "Acceso denegado. Solo administradores autorizados." };
     }
     return { isAdmin: true, user: currentUser };
 };

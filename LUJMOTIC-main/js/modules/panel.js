@@ -140,6 +140,5 @@ export const logoutUser = () => {
         loginButton.innerText = "Iniciar sesión";
     }
 
-    alert("Sesión cerrada correctamente.");
     location.reload();
 };
